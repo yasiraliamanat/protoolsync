@@ -1,0 +1,8 @@
+{
+  "name": "PDFToolsFree",
+  "description": "PDFToolsFree is a fast, free PDF converter and image toolkit offering 25 online tools to convert PDF to Word, merge PDF free, compress PDF online, and edit documents up to 50 MB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
