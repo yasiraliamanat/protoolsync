@@ -48,10 +48,10 @@ export const Footer: React.FC<FooterProps> = ({ t, onNavigate }) => {
             <p className="text-xs text-slate-500">
               Contact:{' '}
               <a
-                href="mailto:contact@protoolsync.com"
+                href="mailto:support@protoolsync.com"
                 className="text-blue-600 hover:underline"
               >
-                contact@protoolsync.com
+                support@protoolsync.com
               </a>
             </p>
           </div>

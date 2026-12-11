@@ -124,10 +124,10 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
             <p>
               Every tool on ProToolSync is 100% free to use with zero registration barriers. Have suggestions or need assistance? Reach out anytime at{' '}
               <a
-                href="mailto:contact@protoolsync.com"
+                href="mailto:support@protoolsync.com"
                 className="text-blue-600 font-medium hover:underline"
               >
-                contact@protoolsync.com
+                support@protoolsync.com
               </a>
               .
             </p>
@@ -138,8 +138,8 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
           <div className="space-y-6 text-sm sm:text-base">
             <p>
               Have a question about one of our 25 PDF or image tools, want to report a formatting issue, or need to reach us regarding advertising and partnerships? Send us a note below or email us directly at{' '}
-              <a href="mailto:contact@protoolsync.com" className="text-blue-600 font-medium hover:underline">
-                contact@protoolsync.com
+              <a href="mailto:support@protoolsync.com" className="text-blue-600 font-medium hover:underline">
+                support@protoolsync.com
               </a>
               .
             </p>
@@ -214,8 +214,8 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
               <Mail className="w-4 h-4 text-blue-600" aria-hidden="true" />
               <span>
                 General, Support & AdSense Inquiries:{' '}
-                <a href="mailto:contact@protoolsync.com" className="text-blue-600 hover:underline">
-                  contact@protoolsync.com
+                <a href="mailto:support@protoolsync.com" className="text-blue-600 hover:underline">
+                  support@protoolsync.com
                 </a>
               </span>
             </div>
@@ -250,8 +250,8 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ slug, onNavigate }) => {
             </h2>
             <p>
               California, US, and EEA residents have the right to know what personal data is collected and to request deletion or opt out of data sharing. Because ProToolSync requires no account creation and does not store uploaded documents, we hold no personal document archive on your behalf. Contact{' '}
-              <a href="mailto:contact@protoolsync.com" className="text-blue-600 font-medium hover:underline">
-                contact@protoolsync.com
+              <a href="mailto:support@protoolsync.com" className="text-blue-600 font-medium hover:underline">
+                support@protoolsync.com
               </a>{' '}
               for any privacy questions.
             </p>
