@@ -42,8 +42,7 @@ function normalizePath(pathname: string): string {
 export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => resolveCurrentRoute());
   const [language, setLanguage] = useState<LanguageCode>(() => {
-    const saved = (localStorage.getItem('protoolsync_lang') ||
-      localStorage.getItem('pdftoolsfree_lang')) as LanguageCode | null;
+    const saved = localStorage.getItem('protoolsync_lang') as LanguageCode | null;
     if (saved && TRANSLATIONS[saved]) return saved;
     return 'en';
   });

@@ -27,24 +27,11 @@ export default defineConfig(() => {
           }
         },
       },
-      // Serve standalone PDF Wala entry at /pdf-wala without modifying the existing app at /
-      {
-        name: 'pdf-wala-route',
-        configureServer(server) {
-          server.middlewares.use((req, _res, next) => {
-            if (req.url === '/pdf-wala' || req.url === '/pdf-wala/') {
-              req.url = '/pdf-wala.html';
-            }
-            next();
-          });
-        },
-      },
     ],
     build: {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
-          pdfWala: path.resolve(__dirname, 'pdf-wala.html'),
         },
         output: {
           manualChunks(id) {
