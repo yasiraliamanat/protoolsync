@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Globe, Menu, Search, X } from 'lucide-react';
 import { TOOLS, type ToolCategory, type ToolDefinition } from '../data/tools';
 import { LANGUAGES, type LanguageCode, type UiTranslation } from '../data/translations';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface HeaderProps {
   currentPath: string;
@@ -242,8 +243,9 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
         </div>
 
-        {/* Zone 3: Language Selector + Mobile Menu Trigger */}
+        {/* Zone 3: Install App + Language Selector + Mobile Menu Trigger */}
         <div className="flex items-center gap-2.5 shrink-0">
+          <PWAInstallButton />
           <div className="relative flex items-center">
             <Globe
               className="w-4 h-4 text-slate-500 absolute start-2.5 pointer-events-none"

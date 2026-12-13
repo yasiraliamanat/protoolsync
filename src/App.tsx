@@ -12,6 +12,7 @@ import { LEGAL_SEO_META, LegalPages, type LegalSlug } from './components/LegalPa
 import { ToolWorkspace } from './components/ToolWorkspace';
 import { TOOL_BY_SLUG, TRENDING_KEYWORDS } from './data/tools';
 import { LANGUAGES, TRANSLATIONS, type LanguageCode } from './data/translations';
+import { OfflineIndicator } from './pwa/PWAInstallButton';
 import { applySeoMetadata } from './utils/seoManager';
 
 const LEGAL_SLUGS = new Set<string>([
@@ -154,6 +155,7 @@ export default function App() {
       <NativeAdBanner adLabel={t.adLabel} />
 
       <Footer t={t} onNavigate={navigate} />
+      <OfflineIndicator />
     </div>
   );
 }
