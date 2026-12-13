@@ -13,6 +13,7 @@ export default defineConfig(() => {
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: [
+          'manifest.json',
           'favicon.ico',
           'apple-touch-icon.png',
           'icon.svg',
@@ -20,40 +21,7 @@ export default defineConfig(() => {
           'sitemap.xml',
           'ads.txt',
         ],
-        manifest: {
-          id: '/',
-          name: 'ProToolSync – Free PDF & Image Tools',
-          short_name: 'ProToolSync',
-          description:
-            'Free online PDF converter and 25 document and image tools supporting files up to 50 MB.',
-          theme_color: '#2563eb',
-          background_color: '#ffffff',
-          display: 'standalone',
-          orientation: 'any',
-          start_url: '/',
-          scope: '/',
-          categories: ['utilities', 'productivity'],
-          icons: [
-            {
-              src: '/pwa-192x192.png',
-              sizes: '192x192',
-              type: 'image/png',
-              purpose: 'any',
-            },
-            {
-              src: '/pwa-512x512.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'any',
-            },
-            {
-              src: '/pwa-maskable-512x512.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'maskable',
-            },
-          ],
-        },
+        manifest: false,
         workbox: {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,mjs}'],
